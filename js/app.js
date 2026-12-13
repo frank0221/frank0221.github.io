@@ -14,21 +14,21 @@ const posts = [
         summary: "链接脚本的 MEMORY、SECTIONS 与位置计数器"
     },
     {
-        title: "系统结构笔记（一）：系统结构基础概念",
+        title: "体系结构笔记（一）：基础概念",
         date: "2026-06-21",
         file: "posts/系统结构笔记（一）：系统结构基本概念.md",
         category: "体系结构",
-        summary: "计算机系统结构基础知识"
+        summary: "计算机体系结构基础知识"
     },
     {
-        title: "系统结构笔记（二）：流水线技术",
+        title: "体系结构笔记（二）：流水线技术",
         date: "2026-06-24",
         file: "posts/系统结构笔记（二）：流水线技术.md",
         category: "体系结构",
         summary: "Pipeline"
     },
     {
-        title: "系统结构笔记（三）：Cache",
+        title: "体系结构笔记（三）：Cache",
         date: "2026-06-27",
         file: "posts/系统结构笔记（三）：Cache/系统结构笔记（三）：Cache.md",
         category: "体系结构",
@@ -49,22 +49,22 @@ const posts = [
         summary: "Matplotlib 常用图表与科研绘图技巧"
     },
     {
-        title: "系统结构笔记（五）：虚拟存储器",
+        title: "体系结构笔记（五）：虚拟存储器",
         date: "2026-10-16",
         file: "posts/系统结构笔记（五）：虚拟存储器/系统结构笔记（五）：虚拟存储器.md",
         category: "体系结构",
         summary: "TLB"
     },
     {
-        title: "系统结构笔记（六）：指令重命名",
-        date: "2026-10-16",
+        title: "体系结构笔记（六）：指令重命名",
+        date: "2026-12-13",
         file: "posts\体系结构笔记（六）：寄存器重命名\体系结构笔记（六）：寄存器重命名.md",
         category: "体系结构",
         summary: "Rename"
     },
     {
-        title: "系统结构笔记（七）：指令解码",
-        date: "2026-10-16",
+        title: "体系结构笔记（七）：指令解码",
+        date: "2026-12-14",
         file: "posts\体系结构笔记（七）：指令解码\体系结构笔记（七）：指令解码.md",
         category: "体系结构",
         summary: "Decode"
