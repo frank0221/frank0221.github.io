@@ -58,14 +58,14 @@ const posts = [
     {
         title: "体系结构笔记（六）：指令重命名",
         date: "2026-12-13",
-        file: "posts\体系结构笔记（六）：寄存器重命名\体系结构笔记（六）：寄存器重命名.md",
+        file: "posts/体系结构笔记（六）：寄存器重命名/体系结构笔记（六）：寄存器重命名.md",
         category: "体系结构",
         summary: "Rename"
     },
     {
         title: "体系结构笔记（七）：指令解码",
         date: "2026-12-14",
-        file: "posts\体系结构笔记（七）：指令解码\体系结构笔记（七）：指令解码.md",
+        file: "posts/体系结构笔记（七）：指令解码/体系结构笔记（七）：指令解码.md",
         category: "体系结构",
         summary: "Decode"
     }
