@@ -54,14 +54,14 @@ const posts = [
         file: "posts/系统结构笔记（五）：虚拟存储器/系统结构笔记（五）：虚拟存储器.md",
         category: "体系结构",
         summary: "TLB"
-    }
+    },
     {
         title: "系统结构笔记（六）：指令重命名",
         date: "2026-10-16",
         file: "posts\体系结构笔记（六）：寄存器重命名\体系结构笔记（六）：寄存器重命名.md",
         category: "体系结构",
         summary: "Rename"
-    }
+    },
     {
         title: "系统结构笔记（七）：指令解码",
         date: "2026-10-16",
